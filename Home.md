@@ -1,6 +1,6 @@
 Welcome to the Java-Ders-Notlari wiki!
 
-# BIL 112 Final Sınavı Soruları ve Cevapları
+# BIL 112 Final Sınavı Soruları
 
  **1.** İçerisinde yarıçap özelliği olan ve bu özelliğin değerini nesne yaratılırken alındığı ve bu özellik için getter setter fonksiyonları olan , ayrıca çevre ve alan hesaplayabilen fonksiyonları olan bir daire sınıfı yazınız. 
  
